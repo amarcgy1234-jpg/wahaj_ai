@@ -1,0 +1,43 @@
+﻿{
+  "version": "rules_v2026_01",
+  "rules": [
+    {
+      "rule_id": "SBC401_01",
+      "severity": "MAJOR",
+      "standard_ref": "SBC 401 Chapter 712",
+      "clause_reference": "4-1-4(7)",
+      "required_fields": ["cable_fixing_detail"],
+      "check": {
+        "type": "exists",
+        "field": "cable_fixing_detail"
+      },
+      "component_ref": "Roof_Array_Zone_C"
+    },
+    {
+      "rule_id": "IEC60364_712_02",
+      "severity": "MAJOR",
+      "standard_ref": "IEC 60364-7-712",
+      "clause_reference": "712.526",
+      "required_fields": ["dc_cable_cross_section_mm2"],
+      "check": {
+        "type": "min_value",
+        "field": "dc_cable_cross_section_mm2",
+        "value": 4
+      },
+      "component_ref": "DC_Cable_Run_A"
+    },
+    {
+      "rule_id": "KSA_GRID_01",
+      "severity": "MINOR",
+      "standard_ref": "KSA Grid Code",
+      "clause_reference": "Earthing 3.2",
+      "required_fields": ["earthing_scheme"],
+      "check": {
+        "type": "equals",
+        "field": "earthing_scheme",
+        "value": "TN-S"
+      },
+      "component_ref": "Main_Earthing_Bar"
+    }
+  ]
+}

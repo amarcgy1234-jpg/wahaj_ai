@@ -1,0 +1,18 @@
+﻿{
+  "dc_cable_cross_section_mm2": {
+    "value": 2,
+    "evidence": {
+      "source_file": "cable_schedule.csv",
+      "source_location": "row=12,col=E",
+      "evidence_text": "DC cable cross-section: 2 mm2"
+    }
+  },
+  "earthing_scheme": {
+    "value": "TT",
+    "evidence": {
+      "source_file": "single_line_diagram.pdf",
+      "source_location": "page=3",
+      "evidence_text": "Earthing scheme: TT"
+    }
+  }
+}
