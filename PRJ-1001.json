@@ -1,0 +1,142 @@
+﻿{
+  "project_id": "PRJ-1001",
+  "compliance_results": {
+    "score": 86,
+    "summary": [
+      {
+        "label": "Files extracted",
+        "value": "3"
+      },
+      {
+        "label": "Drawings parsed",
+        "value": "12"
+      },
+      {
+        "label": "PV capacity",
+        "value": "4.2 MW"
+      },
+      {
+        "label": "Site",
+        "value": "Riyadh Industrial Cluster"
+      }
+    ],
+    "sections": [
+      {
+        "name": "Electrical",
+        "score": 88
+      },
+      {
+        "name": "Structural",
+        "score": 84
+      },
+      {
+        "name": "Fire Safety",
+        "score": 79
+      },
+      {
+        "name": "Interconnection",
+        "score": 92
+      }
+    ]
+  },
+  "mapped_issues": [
+    {
+      "issue_id": "ISS-017",
+      "category": "Clearance",
+      "severity": "High",
+      "location": "Inverter Bay A3",
+      "code_ref": "SASO-PV-410",
+      "description": "Insufficient clearance around inverter heat dissipation zone",
+      "status": "Flagged"
+    },
+    {
+      "issue_id": "ISS-021",
+      "category": "Structural",
+      "severity": "Medium",
+      "location": "Roof Grid 12",
+      "code_ref": "SBC-303",
+      "description": "Anchor spacing exceeds allowable tolerance",
+      "status": "Open"
+    },
+    {
+      "issue_id": "ISS-025",
+      "category": "Electrical",
+      "severity": "Low",
+      "location": "Combiner Box C2",
+      "code_ref": "SEC-217",
+      "description": "Labeling mismatch on DC isolator",
+      "status": "Open"
+    },
+    {
+      "issue_id": "ISS-030",
+      "category": "Fire Safety",
+      "severity": "High",
+      "location": "Stairwell S1",
+      "code_ref": "SBC-806",
+      "description": "Fire access path overlaps with module row",
+      "status": "Open"
+    }
+  ],
+  "validation_summary": {
+    "confirmed": 8,
+    "rejected": 2,
+    "flagged": 1,
+    "agreement_ratio": 0.82
+  },
+  "governance_summary": {
+    "compliance_trend": [
+      {
+        "label": "Sep",
+        "value": 78
+      },
+      {
+        "label": "Oct",
+        "value": 82
+      },
+      {
+        "label": "Nov",
+        "value": 80
+      },
+      {
+        "label": "Dec",
+        "value": 85
+      },
+      {
+        "label": "Jan",
+        "value": 86
+      }
+    ],
+    "issue_density": [
+      {
+        "label": "Rooftop A",
+        "value": 4
+      },
+      {
+        "label": "Rooftop B",
+        "value": 7
+      },
+      {
+        "label": "Carport",
+        "value": 3
+      },
+      {
+        "label": "Inverter Row",
+        "value": 5
+      }
+    ],
+    "agreement_ratio": [
+      {
+        "label": "Phase 1",
+        "value": 0.76
+      },
+      {
+        "label": "Phase 2",
+        "value": 0.8
+      },
+      {
+        "label": "Phase 3",
+        "value": 0.82
+      }
+    ]
+  }
+}
